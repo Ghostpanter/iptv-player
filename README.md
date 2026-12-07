@@ -49,7 +49,7 @@ Example remote placeholders used in the UI (replace with your own server):
 
 ## Icon
 
-Launcher artwork lives under [`art/`](art/) (1024×1024 master) and [`branding/`](branding/). Adaptive + legacy mipmaps are wired in `app/src/main/res/mipmap-*`.
+Launcher artwork lives under [`art/`](art/) (1024×1024 master) and [`branding/`](branding/). The mark uses the in-app forest-dark palette (`#0C1210` / `#161E1B` bezel, `#2BB673` play triangle, thin `#E6B84D` cue). Adaptive + legacy mipmaps are in `app/src/main/res/mipmap-*`.
 
 ## Privacy note
 

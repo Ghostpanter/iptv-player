@@ -1,2 +1,1 @@
-3cb05d716eb17b52b17022572bf7b98ebe77bd66530e86b7388e8b4bf9717d57  dist/jsott-player-release.apk
-335a0c6b40a7af4c5ec3fd9191e09c72e2839a7e67efe669186ae480ca987727  dist/jsott-player-debug.apk
+9bf891cd5de043d1f8067e4b4c6be93bed9438b4692cad4a260e8d21b5274678  dist/jsott-player-release.apk
