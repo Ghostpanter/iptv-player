@@ -7,7 +7,7 @@ A lightweight Android IPTV player for phones, tablets, and Android TV boxes.
 
 ## 中文
 
-轻量 Android IPTV 播放器，适配手机、平板和电视盒子。
+轻量 Android IPTV 播放器，适配手机、平板和电视盒子以及Android4.4.2-17。
 
 ### 功能概览
 
