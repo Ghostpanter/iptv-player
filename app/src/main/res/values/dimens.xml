@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="group_rail_width">140dp</dimen>
+    <dimen name="safe_overscan_min">24dp</dimen>
+    <dimen name="channel_logo">48dp</dimen>
+    <dimen name="channel_row_height">72dp</dimen>
+    <dimen name="epg_row_height">46dp</dimen>
+    <dimen name="epg_channel_col">172dp</dimen>
+    <dimen name="epg_time_header">30dp</dimen>
+    <dimen name="epg_top_bar">118dp</dimen>
+    <dimen name="epg_logo">28dp</dimen>
+    <dimen name="epg_logo_large">52dp</dimen>
+    <dimen name="focus_stroke">2dp</dimen>
+</resources>

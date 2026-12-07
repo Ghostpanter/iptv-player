@@ -1,0 +1,45 @@
+# Gradle / Android
+.gradle/
+build/
+**/build/
+.kotlin/
+local.properties
+*.iml
+.idea/
+.DS_Store
+captures/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Signing / secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+google-services.json
+secrets.properties
+**/keystore.properties
+
+# NDK / CMake
+.externalNativeBuild/
+.cxx/
+obj/
+
+# Outputs kept locally (release APKs go to GitHub Releases, not git)
+dist/*.apk
+dist/**/*.apk
+variants/
+reference/
+
+# Python / tooling caches
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editors
+*.swp
+*~

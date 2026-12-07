@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_app">#0C1210</color>
+    <color name="bg_surface">#161E1B</color>
+    <color name="bg_surface_alt">#1E2925</color>
+    <color name="bg_group">#101815</color>
+    <color name="bg_elevated">#24332E</color>
+    <color name="bg_input">#0A100E</color>
+    <color name="accent">#2BB673</color>
+    <color name="accent_dim">#1A7A4F</color>
+    <color name="accent_soft">#1A3D30</color>
+    <color name="accent_warm">#E6B84D</color>
+    <color name="text_primary">#F3F6F4</color>
+    <color name="text_secondary">#9AADA4</color>
+    <color name="text_muted">#6B7C75</color>
+    <color name="danger">#E85D4C</color>
+    <color name="focus_stroke">#2BB673</color>
+    <color name="now_line">#E6B84D</color>
+    <color name="epg_block">#24352F</color>
+    <color name="epg_block_past">#1A2420</color>
+    <color name="epg_block_now">#1E4A38</color>
+    <color name="epg_block_focus">#2BB673</color>
+    <color name="divider">#1C2A25</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="overlay_scrim">#CC0C1210</color>
+    <color name="transparent">#00000000</color>
+    <color name="epg_overlay_fill">#00000000</color>
+    <color name="epg_overlay_column">#00000000</color>
+    <color name="epg_overlay_header">#99000000</color>
+    <color name="epg_detail_panel">#F01E2925</color>
+    <color name="epg_block_translucent">#12FFFFFF</color>
+    <color name="epg_block_now_translucent">#382BB673</color>
+    <color name="epg_block_past_translucent">#08FFFFFF</color>
+    <color name="epg_cell_border">#47FFFFFF</color>
+    <color name="epg_grid_line">#2EFFFFFF</color>
+    <color name="menu_scrim">#00000000</color>
+    <color name="menu_rail">#00000000</color>
+    <color name="menu_focus_fill">#662BB673</color>
+    <color name="menu_playing_fill">#26FFFFFF</color>
+    <color name="text_shadow">#D9000000</color>
+</resources>
+

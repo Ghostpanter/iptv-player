@@ -1,0 +1,2 @@
+3cb05d716eb17b52b17022572bf7b98ebe77bd66530e86b7388e8b4bf9717d57  dist/jsott-player-release.apk
+335a0c6b40a7af4c5ec3fd9191e09c72e2839a7e67efe669186ae480ca987727  dist/jsott-player-debug.apk

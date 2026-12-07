@@ -1,0 +1,2 @@
+-keep class com.ghostpanter.jsottplayer.** { *; }
+-dontwarn com.google.android.exoplayer2.**
